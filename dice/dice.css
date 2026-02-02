@@ -1,0 +1,36 @@
+#container {
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: 2rem;
+}
+
+button {
+    font-weight: bold;
+    font-size: 1.5rem;
+    border-radius: 10px;
+    border: none;
+    padding: 7px 25px;
+    color: white;
+    background-color: hsl(137, 74%, 28%);
+    cursor: pointer;
+}
+button:hover {
+    background-color: hsl(137, 70%, 37%);
+}
+button:active {
+    background-color: hsl(137, 67%, 42%);
+}
+input {
+    font-size: 1.5rem;
+    width: 150px;
+    font-weight: bold;
+    text-align: center;
+}
+#result {
+    margin: 25px;
+}
+#images img{
+    margin: 25px;
+    width: 120px;
+}
